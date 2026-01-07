@@ -1,5 +1,5 @@
 def greet():
-    print("hello ,git and python")
+    print("Hello ,GitHub!  Learning git is easy")
     
 greet()
     
